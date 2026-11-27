@@ -1,4 +1,4 @@
 GAME_VERSION=1.0.0
-DOWNLOAD_URL=
+DOWNLOAD_URL=https://mega.nz/file/ukAxzC6L#OCW36-C3cD61i8dcn93MWF6RWgAAhYiXHmtXjBYyD5k
 FORCE_UPDATE=false
 CHANGELOG=Primera version de Pokemon Amigos Cup 3.
